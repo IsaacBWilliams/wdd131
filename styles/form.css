@@ -1,6 +1,6 @@
 :root{
     --border: rgb(128, 130, 155);
-    --bold-color: rgb(106, 61, 218);
+    --bold-color: rgb(55, 20, 146);
 
 
     --heading-font: "Archivo Black", sans-serif;
@@ -64,7 +64,7 @@ textarea{
 }
 
 .wf1 input:required, select:required{
-    border-bottom: solid 8px rgb(255, 122, 122);
+    border-bottom: solid 8px rgb(95, 0, 0);
 }
 
 .wf1 input:required:valid, select:required:valid{
@@ -106,7 +106,7 @@ textarea{
 
 footer{
     background-color: var(--bold-color);
-    color: white;
+    color: rgb(255, 255, 255);
     text-align: center;
     font-size: 1.2rem;
     padding: 1rem;
@@ -123,9 +123,9 @@ footer{
     font-size: 1.5rem;
     font-family: var(--accent-font);
     font-weight: 600;
-    background-image: linear-gradient(var(--bold-color), #8989ff);
+    background-color: rgb(106, 61, 218);
     color: white;
-    border: solid 4px rgb(81, 0, 180);
+    border: solid 4px rgb(52, 0, 116);
     border-radius: 6px;
     box-shadow: 4px 4px 4px rgba(70, 51, 126, 0.626);
 }
@@ -150,7 +150,7 @@ footer{
 
 /* ---------- THE STAR RATING ---------- */
 .starRatingGroup:not(:has(input:checked)) > label {
-    color: rgb(255, 122, 122);
+    color: rgb(95, 0, 0);
 }
 
 .starRatingGroup{
@@ -187,7 +187,7 @@ footer{
 }
 
 .starRatingGroup label:hover{
-    color: rgb(139, 0, 181);
+    color: rgb(81, 0, 105);
     transition: 0.2s ease;
 }
 
