@@ -21,7 +21,7 @@ body{
     font-family: var(--body-font);
     font-size: 1.2rem;
     color: var(--text-1);
-    background: linear-gradient(#ffd4a2 94%, #9a653a 100%)
+    background: linear-gradient(var(--background-2) 94%, #9a653a 100%)
 }
 
 /* ---The Header------ */
@@ -135,7 +135,13 @@ footer p{
 #currentyear, #lastModified{
     color: rgb(0, 0, 0);
 }
-
+#reference{
+    font-size: 1.5rem;
+    font-family: var(--body-font);
+    font-weight: 600;
+    color: black;
+    /* background-color: rgb(255, 140, 140); */
+}
 /* --- The Bulk Stuff --- */
 main{
     display: flex;
@@ -150,14 +156,14 @@ main{
     width: 100%;
 }
 
-.chunk{
+section{
     box-sizing: border-box;
     margin-top: 2rem;
     width: 100%;
     margin-bottom: 3rem;
 }
 
-.chunk img{
+section img{
     display: block;
     border: 4px solid var(--text-1);
     box-shadow: 10px 10px 10px #26211a6b;
@@ -193,7 +199,7 @@ h3{
     text-align: center;
     padding-top: .8rem;
     padding-bottom: .5rem;
-    background: linear-gradient(#ffd4a2, rgb(255, 200, 137));
+    background: linear-gradient(var(--background-2), rgb(255, 200, 137));
     color: var(--text-1);
     font-size: 2.5rem;
     font-family: var(--accent-font);
@@ -207,9 +213,8 @@ h4{
     padding: .5rem;
     color: var(--text2);
     width: 100%;
-    border-radius: 5px;
     margin-left: 1rem;
-    background: linear-gradient( to left, #ffd4a2, rgb(255, 200, 137));
+    background: linear-gradient( to left, var(--background-2), rgb(255, 200, 137));
     border-radius: 20px;
 }
 .section p{
@@ -239,6 +244,24 @@ p a{
 .brother h3{
     background: none;
 }
+.count-box{
+    background-color: var(--background-3);
+    border: 4px solid var(--text-1);
+    border-radius: 16px;
+    box-shadow: 10px 10px 10px #26211a6b;
+    max-width: 500px;
+    display: block;
+    text-align: center;
+}
+.count-box h3{
+    background: none;
+    font-size: 1.5rem;
+    border: none;
+}
+.count-box p{
+    margin: .5rem;
+    margin-bottom: 1.2rem;
+}
 /* -------------------------- The Form ------------------------ */
 
 .wf1 {
@@ -265,7 +288,7 @@ textarea{
     box-sizing: border-box;
     display: block;
     background-color: rgb(255, 252, 243);
-    border: solid 2px var(--border);
+    border: solid 2px var(--text-1);
     border-radius: 6px;
     padding: .75rem;
     color: #555555;
@@ -366,7 +389,6 @@ textarea{
     font-family: var(--accent-font);
     font-size: 50px;
     transition: 0.2s ease;
-    color: var(--bold-color);
 }
 
 .starRatingGroup label:hover{
@@ -409,15 +431,8 @@ textarea{
     border: 0;
 }
 
-.starRatingFieldset {
-    border: none;
-    padding: 0;
-    margin: 0;
-}
-
 .starRatingGroup input:focus-visible + label {
     outline-offset: 4px;
-    outline: 3px solid var(--bold-color);
     border-radius: 4px;
 }
 /* The Thank You! Message. */

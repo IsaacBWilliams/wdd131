@@ -5,19 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Who is Dude Dans</title>
     <meta name="author" content="Isaac Williams">
-    <meta name="description" content="This page is an informational site for the popular youtube animator Dude Dans. This site includes fun facts about who he is and what he does, along with the basic need to know information.">
+    <meta name="description" content="This page is an informational site for the popular YouTube animator Dude Dans. This site includes fun facts about who he is and what he does, along with the basic need to know information.">
     <link rel="stylesheet" href="styles/project-landing-page.css">
     <link rel="stylesheet" href="styles/project-landing-page-large.css">
 
     <script src="scripts/project-landing-page.js" defer></script>
 
-    <link rel="icon" href="../images/fav-icon.svg" type="image/svg">
+    <link rel="icon" href="../images/fav-icon.svg" type="image/svg+xml">
 
     <!-- The fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fredoka:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fredoka:wght@400;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
@@ -30,28 +29,28 @@
         </div>
 
         <nav>
-            <button id="menu"></button>
+            <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
             <ul class="navigation">
                 <li><a href="project-start-page.html" title="How Did He Start">How Did He Start</a></li>
                 <li><a href="project-landing-page.html" title="Home Page" class="active">Home Page</a></li>
-                <li><a href="project-merch-page.html" title="Merchandize">Merchandize</a></li>
+                <li><a href="project-merch-page.html" title="Merchandise">Merchandise</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <div class="chunk">
+        <section>
             <h3>The Basics</h3>
             <div class="section">
                 <h4>Who is Dude Dans?</h4>
-                <p><a href="https://www.youtube.com/@dude.dans_" target="_blank" rel="noopener noreferrer"><b>Dude Dans</b></a> is a popular YouTube animator who creates entertaining animated videos for viewers around the world. Through his creativity and unique animation style, he has built an audience of over <b>11 Million</b> fans who enjoy watching his content.</p>
+                <p><a href="https://www.youtube.com/@dude.dans_" target="_blank" rel="noopener noreferrer"><b>Dude Dans</b></a> is a popular YouTube animator who creates entertaining animated videos for viewers around the world. Through his creativity and unique animation style, he has built an audience of over <b>11 Million</b> subscribers who enjoy watching his content.</p>
             </div>
             <div class="section">
                 <h4>What Style Are His Videos?</h4>
                 <p><a href="https://www.youtube.com/@dude.dans_" target="_blank" rel="noopener noreferrer"><b>Dude Dans</b></a> creates a variety of entertaining videos, including animated memes, storytelling, and funny skits featuring interactions between his characters. His videos combine humor and creativity to keep viewers entertained.</p>
             </div>
-            <img id="dans-image1" src="images/dude-dans-image1.webp" alt="An image of Dude Dans the animated chatacter." width="300" height="600" loading="lazy">
-        </div>
-        <div class="chunk">
+            <img id="dans-image1" src="images/dude-dans-image1.webp" alt="An image of Dude Dans the animated character." width="300" height="600" loading="lazy">
+        </section>
+        <section>
             <h3>The Real Dans</h3>
             <div class="section">
                 <h4>Who Is The Creator?</h4>
@@ -62,9 +61,9 @@
                 <p>Dans has quite a few interesting hobbies and personal stories! He comes from a large family with 14 siblings, enjoys playing Super Smash Bros., and participates in a pumpkin-carving contest every year, which he has won multiple times.</p>
             </div>
             <img id="dans-image2" src="images/dude-dans-image2.webp" alt="An image of Dans the creator of Dude Dans" width="360" height="360" loading="lazy">
-        </div>
-        <div class="chunk chunk-no-img">
-            <h3>frequently asked questions</h3>
+        </section>
+        <section class="chunk-no-img">
+            <h3>frequently Asked Questions</h3>
             <div class="section">
                 <h4>&bull; What programs does he use to make his animations?</h4>
                 <p>Dans uses two main programs to create his animations. He draws all of his artwork using <a href="https://inkscape.org/" target="_blank" rel="noopener noreferrer"><b>Inkscape</b></a> a free drawing program, and then brings his drawings to life using <a href="https://www.adobe.com/products/animate.html" target="_blank" rel="noopener noreferrer"><b>Adobe Animate</b></a>. For beginners looking to get into animation, he also recommends <a href="https://www.flipaclip.com/" target="_blank" rel="noopener noreferrer"><b>FlipaClip</b></a> as a free alternative.</p>
@@ -76,16 +75,17 @@
                 <p>Want to know more? Visit our <a href="project-start-page.html" rel="noopener noreferrer"><b>How Did He Start</b></a>? page to learn more about his journey as an animator!</p>
             </div>
             <div class="section">
-                <h4>&bull; Does he have Merchandize</h4>
+                <h4>&bull; Does he have Merchandise</h4>
                 <p>Yes! Dude Dans has recently launched his own merchandise, including the brand-new Pug Plush!</p>
 
                 <p>Want to learn more? Visit our <a href="project-merch-page.html" rel="noopener noreferrer"><b>Merchandise</b></a> page to find out more about his products, or head over to <a href="https://dudedans.shop/products/dude-dans-pug-plush-copy" target="_blank" rel="noopener noreferrer"><b>dudedans.shop</b></a> to order your very own Pug Plush today!</p>
             </div>
-        </div>
+        </section>
 
     </main>
         <footer>
             <p>&copy;<span id="currentyear"></span> 🌲 Isaac Williams 🌲 Utah</p>
+            <p><a href="project-reference-page.html" id="reference">Reference Page</a></p>
             <p id="lastModified"></p>
         </footer>
 </body>

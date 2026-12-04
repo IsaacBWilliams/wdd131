@@ -18,32 +18,32 @@
         margin-left: 20%;
     }
     /* The Main Stuff */
-    /* Chunk */
-    .chunk {
+    /* section */
+    section {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 1rem;
     }
     
-    .chunk h3{
+    section h3{
         grid-column: 1 / 3;
     }
     
-    .chunk .section{
+    section .section{
         grid-column: 1;
         margin-top: 0;
     }
-    .chunk .section-long{
+   section .section-long{
         grid-column: 1 / 3;
     }
     
-    .chunk img{
+   section img{
         margin-top: 0;
         grid-column: 2;
         grid-row: 2 / 4;
         margin: auto auto;
     }
-    /* Chunk-no-img */
+    /* .chunk-no-img */
     .chunk-no-img{
         display: block;
     }

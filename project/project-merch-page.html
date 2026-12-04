@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dude Dans Merchandize Information Page</title>
+    <title>Dude Dans Merchandise Information Page</title>
     <meta name="author" content="Isaac Williams">
-    <meta name="description" content="This page is an informational site for the popular Youtube animator Dude Dans's merch. It includes all the information you need to know to locate and buy one of his Pug plushies.">
+    <meta name="description" content="This page is an informational site for the popular YouTube animator Dude Dans's merch. It includes all the information you need to know to locate and buy one of his Pug plushies.">
     <link rel="stylesheet" href="styles/project-landing-page.css">
     <link rel="stylesheet" href="styles/project-landing-page-large.css">
     <script src="scripts/project-landing-page.js" defer></script>
 
-    <link rel="icon" href="../images/fav-icon.svg" type="image/svg">
+    <link rel="icon" href="../images/fav-icon.svg" type="image/svg+xml">
 
     <!-- The fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fredoka:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fredoka:wght@400;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 </head>
 <body>
@@ -29,16 +29,16 @@
         </div>
 
         <nav>
-            <button id="menu"></button>
+            <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
             <ul class="navigation">
                 <li><a href="project-start-page.html" title="How Did He Start">How Did He Start</a></li>
                 <li><a href="project-landing-page.html" title="Home Page">Home Page</a></li>
-                <li><a href="project-merch-page.html" title="Merchandize" class="active">Merchandize</a></li>
+                <li><a href="project-merch-page.html" title="Merchandise" class="active">Merchandise</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <div class="chunk">
+        <section>
             <h3>The Pug Plushie</h3>
             <div class="section">
                 <h4>What You Need To Know</h4>
@@ -52,18 +52,18 @@
                         <p>The plush costs $30 USD. Shipping is an additional fee, which varies depending on the destination country.</p>
                     </li>
                     <li>
-                        <h5>How many are sold?</h5>
+                        <h5>How many have been sold?</h5>
                         <p>Although the exact number is unknown, it is estimated that well over a few hundred Pug plushies have been sold.</p>
                     </li>
                 </ul>
             </div>
-            <img id="plush-image1" src="images/dude-dans-plush1.webp" alt="An image of Dude Dans's new pug plushie'" loading="lazy" width="350" height="460">
-        </div>
-        <div class="chunk">
-            <h3>Have you bought one</h3>
+            <img id="plush-image1" src="images/dude-dans-plush1.webp" alt="An image of Dude Dans's new pug plushie" fetchpriority="high" width="350" height="460">
+        </section>
+        <section>
+            <h3>Have you bought one?</h3>
             <div class="section section-long">
                 <h4>Please Fill Out This Form</h4>
-                <p>We'd love to hear what you think about the Pug plush! Leaving a review is completely optional.Your feedback helps us better understand customer opinions. Thank you for sharing your thoughts!</p>
+                <p>We'd love to hear what you think about the Pug plush! Leaving a review is completely optional. Your feedback helps us better understand customer opinions. Thank you for sharing your thoughts!</p>
             </div>
             <div class="section-long">
                 <form method="get" class="wf1 section-long">
@@ -71,12 +71,13 @@
                     <!-- The Product Amount Part -->
                     <label class="bold">Product Amount*<select id="proAmount" name="proAmount" required>
                         <option disabled selected value="">Select an Amount ... &#9660;</option>
-                        <option value="">1 Pug</option>
-                        <option value="">2 Pugs</option>
-                        <option value="">3 Pugs</option>
-                        <option value="">4 Pugs</option>
-                        <option value="">5 Pugs</option>
-                        <option value="">Other</option>
+                        <option value="1">1 Pug</option>
+                        <option value="2">2 Pugs</option>
+                        <option value="3">3 Pugs</option>
+                        <option value="4">4 Pugs</option>
+                        <option value="5">5 Pugs</option>
+                        <option value="6">6 Pugs</option>
+                        <option value="7">7 Pugs</option>
                     </select></label>
     
                     <!--The Star arrival  Part -->
@@ -90,19 +91,19 @@
                     </div>
     
                     <!-- The Date of arrival Part -->
-                    <label class="bold">Date of arrival *<input type="date" id="dateOfArrival " name="dateOfArrival" required></label>
+                    <label class="bold">Date of arrival *<input type="date" id="dateOfArrival" name="dateOfArrival" required></label>
                 
                     <!-- The Person Its For Part-->
                     <div class="divLabel">Who did you buy it for?</div>
-                    <p>(Please select all that aply)</p>
-                    <label><input type="checkbox" id="myself" name="myself" value="yes">Myself</label>
-                    <label><input type="checkbox" id="sibling" name="sibling" value="yes">A Sibling</label>
-                    <label><input type="checkbox" id="child" name="child" value="yes">A Child</label>
-                    <label><input type="checkbox" id="parent" name="parent" value="yes">A Parent</label>
-                    <label><input type="checkbox" id="relative" name="relative" value="yes">A Relative</label>
+                    <p>(Please select all that apply)</p>
+                    <label><input type="checkbox" id="myself" name="pugFor" value="Yourself">Myself</label>
+                    <label><input type="checkbox" id="sibling" name="pugFor" value="A Sibling">A Sibling</label>
+                    <label><input type="checkbox" id="child" name="pugFor" value="A child">A Child</label>
+                    <label><input type="checkbox" id="parent" name="pugFor" value="A Parent">A Parent</label>
+                    <label><input type="checkbox" id="relative" name="pugFor" value="A Relative">A Relative</label>
     
-                    <!-- The Writen Review Part -->
-                    <label>Writen Review<span class="smallPrint">(This is optional)</span><textarea id="writenReview" name="writenReview"></textarea></label>
+                    <!-- The 	Written Review Part -->
+                    <label>Written Review <span class="smallPrint">(This is optional)</span><textarea id="writtenReview" name="writtenReview"></textarea></label>
     
                     <!-- The Name Part -->
                     <label>Your Name<span class="smallPrint" >(This is optional)</span><input type="text" id="name" name="name" autocomplete="name"></label>
@@ -115,11 +116,17 @@
                     <p>Your feedback is greatly appreciated.</p>
                 </div>
             </div>
-        </div>
+        </section>
+        <section class="count-box">
+            <h3>How Many Pugs Have You Bought?</h3>
+            <p id="pug-amount-text"></p>
+            <p id="pug-people-text"></p>
+        </section>
 
     </main>
         <footer>
             <p>&copy;<span id="currentyear"></span> 🌲 Isaac Williams 🌲 Utah</p>
+            <p><a href="project-reference-page.html" id="reference">Reference Page</a></p>
             <p id="lastModified"></p>
         </footer>
 </body>
